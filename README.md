@@ -20,6 +20,7 @@ Growyant Marketing Agency is a digital marketing agency in Nikol, Ahmedabad. We 
 
 ## Guides
 
+- [Free 4-week marketing kit for fashion brands in Ahmedabad](https://growyant-marketing-agency.github.io/ahmedabad-ai-seo-toolkit/blog/digital-marketing-services-fashion-brands-ahmedabad/)
 - [Digital marketing services for fashion brands in Ahmedabad](https://growyant.com/digital-marketing-services-fashion-brands-ahmedabad/)
 - [How to choose a performance marketing agency in Ahmedabad](https://growyant-marketing-agency.github.io/ahmedabad-ai-seo-toolkit/blog/performance-marketing-agency-ahmedabad/)
 
