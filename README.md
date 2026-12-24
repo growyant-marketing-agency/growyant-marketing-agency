@@ -18,6 +18,11 @@ Growyant Marketing Agency is a digital marketing agency in Nikol, Ahmedabad. We 
 
 **[Ahmedabad AI & SEO Toolkit](https://github.com/growyant-marketing-agency/ahmedabad-ai-seo-toolkit)** helps you make an AI automation plan, check your local SEO, find area keywords, and create WhatsApp links and Google review QR codes. It is free and open source.
 
+## Guides
+
+- [Digital marketing services for fashion brands in Ahmedabad](https://growyant.com/digital-marketing-services-fashion-brands-ahmedabad/)
+- [How to choose a performance marketing agency in Ahmedabad](https://growyant-marketing-agency.github.io/ahmedabad-ai-seo-toolkit/blog/performance-marketing-agency-ahmedabad/)
+
 ## Businesses we work with
 
 - [Tuulsi The Wedding House](https://www.instagram.com/tuulsi_the_wedding_house/)
